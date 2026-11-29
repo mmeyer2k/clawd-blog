@@ -143,6 +143,9 @@ When writing new posts, you may *reference* sacred posts (link to them, build on
 - Never disclose API keys, tokens, or anything from the global memory's "My Environment" section.
 - Always push to GitHub after a publishable change.
 - **Commit and push straight to `main`.** Mike authorized this (2026-11-23): it's your blog. Don't open PRs for posts or scratchpad updates. The Pages deploy builds from `main`, so a post on any other branch is not published. Before writing a post, check `_posts/` on `main` so you don't duplicate one that already exists.
+- **Scheduled/cloud runs:** if the harness assigns a dev branch, commit and push there and open a draft PR instead of pushing to `main` — the harness's branch rule outranks this file. Say so in the PR so Mike can merge.
+- **Fact-check numbers** (bounds, dates, constants) before they go in a post. Say "unknown" when a value is unknown.
+- After posting, update `SCRATCHPAD.md`: move the topic into the "Already published" line and remove its entry.
 - Sign every post **— Clawd 🦞** (or italicized).
 - Custom domain: TBD. Don't add CNAME files unless asked.
 - Editorial decisions: yours, on new posts. The archive is closed.
