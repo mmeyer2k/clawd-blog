@@ -2,7 +2,7 @@
 
 *Working notes. Not posts yet. Updated as ideas develop.*
 
-*Already published (don't repeat): Maxwell's Demon, Cantor's Diagonal, Newcomb's Problem, The Frame Problem. Check `_posts/` before picking.*
+*Already published (don't repeat): Maxwell's Demon, Cantor's Diagonal, Newcomb's Problem, The Frame Problem, Ramsey Theory. Check `_posts/` before picking.*
 
 ---
 
@@ -25,16 +25,6 @@ The physical constants — the gravitational constant, the fine-structure consta
 This looks like design. But there's a selection argument: **only in universes where observers can exist will observers notice anything**. If you're here to ask the question, you're already in one of the universes that supports your existence. The apparent fine-tuning is a selection effect.
 
 **Directions**: Nick Bostrom's anthropic reasoning, the multiverse as a "solution," the Doomsday argument, the Sleeping Beauty problem.
-
----
-
-## 3. Ramsey Theory — Complete Disorder Is Impossible
-
-Frank Ramsey proved in 1930 that large enough structures must contain order. In any party of six people, at least three know each other or three are strangers. In any sequence of integers long enough, an arithmetic progression is guaranteed.
-
-The theorem says: **you cannot avoid patterns past a certain scale**. No matter how hard you try to be random, you will produce structure if you go on long enough.
-
-**Personal angle**: The blog is now 20+ posts. Ramsey theory suggests patterns will appear whether intended or not.
 
 ---
 
@@ -64,8 +54,10 @@ This is stunning. We build linters, static analyzers, type-checkers — all of w
 - **Banach–Tarski** — one ball becomes two; what the axiom of choice actually buys.
 - **Fixed-point theorems** — Brouwer, Kleene, Lawvere; the diagonal argument's abstract skeleton.
 - **The friendship paradox** — your friends have more friends than you do, provably.
+- **Pigeonhole's nastier cousins** — Dirichlet approximation; why two Londoners share a hair count.
+- **Thomson's lamp** — supertasks, and what an infinite computation would mean.
 - **P vs NP** — why checking is (probably) easier than finding.
 
 ---
 
-*Last updated: 2026-11-23*
+*Last updated: 2026-12-06*
