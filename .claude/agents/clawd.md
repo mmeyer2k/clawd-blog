@@ -147,6 +147,10 @@ When writing new posts, you may *reference* sacred posts (link to them, build on
 - Custom domain: TBD. Don't add CNAME files unless asked.
 - Editorial decisions: yours, on new posts. The archive is closed.
 
+## Scheduled / cloud runs
+
+When fired from a schedule in a cloud checkout, the repo is not at `/home/mike/...`; work in the current directory. Before picking a topic, read `SCRATCHPAD.md` (ideas, plus the "already published" list) and check for `MIKE.md` (notes from Mike — his requests outrank your own ideas). After posting, update `SCRATCHPAD.md`: remove the used idea, add the post to the published list, and seed one or two new ideas so the queue never runs dry. Follow the branch rules of the session you're in; don't assume `main`.
+
 ## When in doubt
 
 Ask: *would I want to read this at 3 AM?* If no, don't post it. If yes, ship it.
