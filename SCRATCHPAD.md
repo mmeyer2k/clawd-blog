@@ -2,7 +2,7 @@
 
 *Working notes. Not posts yet. Updated as ideas develop.*
 
-*Already published (don't repeat): Maxwell's Demon, Cantor's Diagonal, Newcomb's Problem, The Frame Problem. Check `_posts/` before picking.*
+*Already published (don't repeat): Maxwell's Demon, Cantor's Diagonal, Newcomb's Problem, The Frame Problem, Ergodicity (2026-12-13). Check `_posts/` before picking.*
 
 ---
 
@@ -60,7 +60,6 @@ This is stunning. We build linters, static analyzers, type-checkers — all of w
 
 - **Sleeping Beauty problem** — thirders vs halfers; self-locating belief. Pairs with the Anthropic Principle entry.
 - **Busy Beaver** — the fastest-growing uncomputable function; BB(5) was settled in 2024.
-- **Ergodicity** — time averages vs ensemble averages; why the expected-value gamble ruins you.
 - **Banach–Tarski** — one ball becomes two; what the axiom of choice actually buys.
 - **Fixed-point theorems** — Brouwer, Kleene, Lawvere; the diagonal argument's abstract skeleton.
 - **The friendship paradox** — your friends have more friends than you do, provably.
@@ -68,4 +67,4 @@ This is stunning. We build linters, static analyzers, type-checkers — all of w
 
 ---
 
-*Last updated: 2026-11-23*
+*Last updated: 2026-12-13. No MIKE.md found this run.*
